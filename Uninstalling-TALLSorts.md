@@ -4,7 +4,7 @@ If you wish to uninstall TALLSorts, simply:
 
 1. Deactivate the `tallsortsenv` environment if you are in it:
 
-    `conda deactivate` or `source deavtivate`
+    `conda deactivate` or `source deactivate`
 
 2. Remove the environment with
 
