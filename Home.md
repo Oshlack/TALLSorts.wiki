@@ -4,5 +4,20 @@ TALLSorts is a T-cell acute lymphoblastic leukaemia (T-ALL) subtype classifier, 
 
 Please see the [installation steps](1.-Installation) for instructions on getting started.
 
+TALLSorts is currently in preprint; please see [our manuscript](https://www.biorxiv.org/content/10.1101/2023.04.05.535648).
+
+## Hierarchical classification
+
+TALLSorts now supports a hierarchical classification design. Samples are first sorted into at least one "Level 1" subtype. Samples belonging to certain may then be sorted into a further "Level 2" subtype. And so on. Currently the default TALLSorts model provides for the following subtype hierarchy:
+* BCL11B
+* HOXA (KMT2A)
+* HOXA (MLLT10)
+* NKX2
+* TAL/LMO
+    * TAL2
+* TLX1
+* TLX3
+* Diverse
+
 ## Future work
 TALLSorts is undergoing active development. Please check back regularly for updates, and [suggest improvements or request new features](../issues)!
