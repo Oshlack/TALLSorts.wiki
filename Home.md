@@ -4,7 +4,7 @@ TALLSorts is a T-cell acute lymphoblastic leukaemia (T-ALL) subtype classifier, 
 
 Please see the [installation steps](1.-Installation) for instructions on getting started.
 
-TALLSorts is published in [_Blood Advances_](https://doi.org/10.1182/bloodadvances.2023010385).
+TALLSorts is published in [_Blood Advances_](https://doi.org/10.1182/bloodadvances.2023010385); please cite us if you use TALLSorts.
 
 ## Hierarchical classification
 
