@@ -20,4 +20,4 @@ TALLSorts now supports a hierarchical classification design. Samples are first s
 * Diverse
 
 ## Future work
-TALLSorts is undergoing active development. Please check back regularly for updates, and [suggest improvements or request new features](../issues)!
+TALLSorts is undergoing active development. Please check back regularly for updates, and [suggest improvements, report bugs or request new features](../issues)!
